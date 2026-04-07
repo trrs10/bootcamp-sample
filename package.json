@@ -1,0 +1,25 @@
+{
+  "name": "bootcamp-sample",
+  "version": "1.0.0",
+  "description": "Mi primer proyecto Javascript",
+  "main": "index.js",
+  "scripts": {
+    "dev": "servor src/ index.html 1234 --reload",
+    "lint": "oxlint src/",
+    "format": "oxfmt src/"
+  },
+  "keywords": [
+    "javascript",
+    "html",
+    "gym"
+  ],
+  "author": "Fran",
+  "license": "MIT",
+  "packageManager": "pnpm@10.33.0",
+  "type": "module",
+  "devDependencies": {
+    "oxfmt": "^0.43.0",
+    "oxlint": "^1.58.0",
+    "servor": "^4.0.2"
+  }
+}
